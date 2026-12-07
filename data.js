@@ -5,7 +5,7 @@
 
 /* 1. PENGATURAN TOKO */
 const CONFIG = {
-  wa: "6281234567890",   // nomor WhatsApp admin: 62 + nomor tanpa 0 di depan
+  wa: "6288232189965",   // nomor WhatsApp admin: 62 + nomor tanpa 0 di depan
   brand: "Undangan Bahagia",
   formEndpoint: "",      // opsional: URL Formspree / Google Apps Script. Kosong = pesanan dikirim lewat WhatsApp
   tentang: "Undangan Bahagia adalah studio desain undangan pernikahan digital. Kami merancang tema yang elegan, memasukkan data pernikahan Anda, lalu mengirim satu tautan yang siap dibagikan ke semua tamu. Tanpa aplikasi, tanpa ribet."
