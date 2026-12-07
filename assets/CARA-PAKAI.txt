@@ -1,0 +1,2 @@
+hero.jpg : foto pasangan untuk beranda (disarankan 1200x1000 px, wajah di sisi kanan, JPG/WebP di bawah 250 KB).
+og-cover.jpg : gambar pratinjau saat tautan dibagikan (1200x630 px).
